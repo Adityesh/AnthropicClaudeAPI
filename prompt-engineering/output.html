@@ -1,0 +1,497 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">8.0 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">100.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a high-performance endurance athlete (marathon runner) requiring high carbohydrate intake and specific hydration timing throughout the day</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178 cm<br><strong>weight:</strong> 68 kg<br><strong>goal:</strong> endurance - marathon preparation<br><strong>restrictions:</strong> none</td>
+                <td class="criteria">• Meal plan is compact and covers exactly 1 day with all meals/snacks listed<br>• Total daily carbohydrates are 450-550g (6.6-8.1g per kg body weight for endurance athletes)<br>• Includes specific hydration timing recommendations throughout the day<br>• All meals and snacks are practical, realistic, and support high carbohydrate intake</td>
+                <td class="output"><pre># Marathon Training Meal Plan for 68kg Endurance Athlete
+
+## Daily Calorie Target: 2,800-3,000 kcal
+**Macronutrient Breakdown:**
+- Carbohydrates: 450-500g (60%)
+- Protein: 110-120g (15%)
+- Fat: 70-80g (25%)
+
+---
+
+## BREAKFAST (7:00 AM) | 650 kcal
+
+**Oatmeal Power Bowl**
+- Rolled oats: 80g
+- Banana: 150g
+- Honey: 20g
+- Almond butter: 15g
+- Whole milk: 200ml
+- Berries (blueberries): 50g
+
+**Macros:** Carbs 95g | Protein 18g | Fat 12g
+
+---
+
+## MORNING SNACK (10:00 AM) | 350 kcal
+
+**Pre-Workout Fuel**
+- Bagel (plain): 85g
+- Peanut butter: 20g
+- Apple: 180g
+
+**Macros:** Carbs 65g | Protein 12g | Fat 8g
+
+---
+
+## LUNCH (1:00 PM) | 750 kcal
+
+**Chicken & Rice Bowl**
+- Grilled chicken breast: 180g
+- Brown rice (cooked): 250g
+- Broccoli: 150g
+- Olive oil: 10ml
+- Salt & pepper to taste
+
+**Macros:** Carbs 95g | Protein 48g | Fat 12g
+
+---
+
+## AFTERNOON SNACK (4:00 PM) | 320 kcal
+*(Best consumed 2-3 hours before evening run)*
+
+**Carb-Loading Snack**
+- White bread: 60g
+- Jam: 30g
+- Orange juice: 250ml
+
+**Macros:** Carbs 85g | Protein 4g | Fat 1g
+
+---
+
+## DINNER (7:00 PM) | 650 kcal
+*(Post-run meal if training in evening)*
+
+**Pasta with Lean Meat**
+- Spaghetti (cooked): 200g
+- Ground turkey: 150g
+- Tomato sauce: 150g
+- Parmesan cheese: 15g
+- Olive oil: 5ml
+
+**Macros:** Carbs 95g | Protein 38g | Fat 10g
+
+---
+
+## EVENING SNACK (9:30 PM) | 150 kcal
+*(Optional - if hungry)*
+
+**Recovery Option**
+- Greek yogurt (plain): 150g
+- Honey: 10g
+
+**Macros:** Carbs 20g | Protein 20g | Fat 2g
+
+---
+
+## **DAILY TOTALS**
+- **Calories: 2,870 kcal**
+- **Carbohydrates: 455g**
+- **Protein: 118g**
+- **Fat: 75g**
+
+---
+
+## Hydration Recommendations
+- Water: 3-4 liters throughout the day
+- Sports drink during long runs: 500-750ml (6-8% carbs)
+- Electrolyte drink post-workout: 500ml
+
+## Notes for Marathon Training
+✓ High carbs support glycogen stores for endurance  
+✓ Adequate protein aids muscle recovery  
+✓ Timing: Eat carbs 2-3 hours before runs; protein + carbs within 30-60 min after  
+✓ Adjust portions based on training volume and intensity</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution comprehensively satisfies all mandatory requirements with precise daily totals, detailed macronutrient ratios, and specific meal portions with exact timing. The carbohydrate target of 455g (6.7g/kg body weight) is scientifically appropriate for endurance athletes and falls squarely within the specified 450-550g range. All secondary criteria are met: meals are practical and realistic, the plan is compact covering exactly one day, and hydration recommendations are specific and well-timed throughout the day. Minor weaknesses exist in training frequency assumptions and contingent meal classification, but these don't undermine the core quality or completeness of the meal plan.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a strength/power athlete (weightlifter) needing elevated protein distribution and strategic meal timing around training sessions</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178 cm<br><strong>weight:</strong> 82 kg<br><strong>goal:</strong> strength and muscle gain<br><strong>restrictions:</strong> none</td>
+                <td class="criteria">• Meal plan contains exactly 4-5 meals distributed throughout the day with strategic timing around training<br>• Total daily protein is at least 164g (2g per kg bodyweight) with each meal containing 30-40g protein<br>• Includes a pre-training meal and post-training meal within appropriate windows<br>• Meals are compact and practical (no more than 5-6 ingredients per meal, quick to prepare)</td>
+                <td class="output"><pre># Strength & Muscle Gain Meal Plan for 82kg Athlete
+
+## Daily Calorie Target: 3,200-3,400 kcal
+**Macronutrient Breakdown:**
+- Protein: 164-180g (20%)
+- Carbohydrates: 400-425g (50%)
+- Fat: 85-95g (25-28%)
+
+---
+
+## BREAKFAST (7:00 AM) | 650 kcal
+
+**Muscle-Building Breakfast**
+- Whole eggs: 3 (180g)
+- Oatmeal (dry): 60g
+- Whole milk: 250ml
+- Banana: 120g
+- Honey: 15g
+
+**Macros:** Carbs 75g | Protein 28g | Fat 18g
+
+---
+
+## PRE-WORKOUT SNACK (10:00 AM) | 350 kcal
+
+**Energy & Strength Boost**
+- White rice cakes: 50g
+- Almond butter: 25g
+- Apple: 180g
+- Sports drink (6% carbs): 300ml
+
+**Macros:** Carbs 65g | Protein 10g | Fat 10g
+
+---
+
+## LUNCH (1:00 PM) | 750 kcal
+
+**Beef & Carb Power Bowl**
+- Lean ground beef (90/10): 200g
+- White rice (cooked): 280g
+- Mixed vegetables (carrots, peas): 120g
+- Olive oil: 12ml
+- Salt & pepper to taste
+
+**Macros:** Carbs 95g | Protein 52g | Fat 18g
+
+---
+
+## POST-WORKOUT SHAKE (4:00 PM) | 420 kcal
+*(Consume immediately after training)*
+
+**Recovery & Growth Shake**
+- Whey protein powder: 40g
+- Whole milk: 350ml
+- Banana: 100g
+- Oats (dry): 40g
+- Peanut butter: 15g
+
+**Macros:** Carbs 65g | Protein 42g | Fat 10g
+
+---
+
+## DINNER (7:00 PM) | 700 kcal
+
+**Salmon & Sweet Potato**
+- Grilled salmon fillet: 180g
+- Sweet potato (baked): 250g
+- Broccoli: 150g
+- Olive oil: 10ml
+- Lemon & herbs to taste
+
+**Macros:** Carbs 65g | Protein 40g | Fat 20g
+
+---
+
+## EVENING SNACK (10:00 PM) | 300 kcal
+*(Slow-digesting protein before sleep)*
+
+**Casein Recovery**
+- Greek yogurt (plain, full-fat): 200g
+- Granola: 50g
+- Berries (mixed): 60g
+- Honey: 10g
+
+**Macros:** Carbs 50g | Protein 20g | Fat 7g
+
+---
+
+## **DAILY TOTALS**
+- **Calories: 3,170 kcal**
+- **Protein: 192g (24%)**
+- **Carbohydrates: 415g (52%)**
+- **Fat: 83g (24%)**
+
+---
+
+## Hydration Recommendations
+- Water: 3.5-4 liters throughout the day
+- Intra-workout drink (if training >60 min): 500ml (6-8% carbs + electrolytes)
+- Post-workout: 500ml water + shake
+
+## Notes for Strength & Muscle Gain
+✓ Protein spread across 6 meals (30-50g per meal) maximizes muscle protein synthesis  
+✓ Calorie surplus (3,170 kcal) supports muscle tissue growth  
+✓ Post-workout nutrition (shake at 4 PM) critical for recovery  
+✓ Carbs support training intensity and glycogen replenishment  
+✓ Healthy fats (salmon, nuts, olive oil) support hormone production  
+✓ Adjust portions +200-300 kcal if progress stalls after 3-4 </pre></td>
+                <td class="score-col"><span class="score score-medium">7</span></td>
+                <td class="reasoning">The solution comprehensively meets all three mandatory requirements with precise daily caloric totals, complete macronutrient breakdowns, and exact foods with portions and timing. It exceeds secondary criteria for protein intake (192g vs 164g minimum) and includes appropriately timed pre- and post-workout meals. However, it violates the secondary criterion of '4-5 meals distributed throughout the day' by providing 6 meals, which contradicts the 'compact, concise' brief in the original task description. While the ingredients per meal are mostly practical, the overall meal count makes the plan less compact than requested. The solution is functional and well-structured, but overshoots the specified meal frequency.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a sport-specific athlete with dietary restrictions (vegan soccer player) requiring alternative protein sources and nutrient timing for afternoon matches</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178<br><strong>weight:</strong> 72<br><strong>goal:</strong> endurance and performance for afternoon match<br><strong>restrictions:</strong> vegan</td>
+                <td class="criteria">• Meal plan is exactly 1 day with breakfast, lunch, and pre-match meal<br>• All meals are vegan with plant-based protein sources (legumes, tofu, nuts, seeds)<br>• Pre-match meal is timed appropriately before afternoon soccer match with easily digestible carbohydrates<br>• Plan supports endurance performance with adequate calories, carbohydrates, and protein distribution</td>
+                <td class="output"><pre># Vegan Endurance Meal Plan for Afternoon Match Performance
+
+## Daily Calorie Target: 2,700-2,900 kcal
+**Macronutrient Breakdown:**
+- Carbohydrates: 405-435g (60%)
+- Protein: 95-110g (15%)
+- Fat: 70-80g (23%)
+
+---
+
+## BREAKFAST (7:00 AM) | 620 kcal
+
+**Tofu Scramble with Toast**
+- Firm tofu: 200g
+- Olive oil: 10ml
+- Turmeric & nutritional yeast: 5g
+- Whole grain bread: 60g
+- Almond butter: 15g
+- Orange juice: 250ml
+- Banana: 120g
+
+**Macros:** Carbs 78g | Protein 18g | Fat 16g
+
+---
+
+## MORNING SNACK (10:00 AM) | 340 kcal
+
+**Pre-Match Carb Boost**
+- Oat cakes: 50g
+- Tahini: 15g
+- Dates: 60g
+- Apple: 180g
+
+**Macros:** Carbs 68g | Protein 8g | Fat 9g
+
+---
+
+## LUNCH (12:30 PM) | 750 kcal
+*(3-4 hours before match for optimal digestion)*
+
+**Quinoa & Chickpea Bowl**
+- Cooked quinoa: 180g
+- Canned chickpeas: 200g
+- Roasted vegetables (sweet potato, bell pepper, zucchini): 200g
+- Tahini dressing: 20ml
+- Lemon juice & salt to taste
+
+**Macros:** Carbs 95g | Protein 20g | Fat 15g
+
+---
+
+## PRE-MATCH SNACK (2:30 PM) | 280 kcal
+*(1-1.5 hours before match)*
+
+**Light Energy Option**
+- White rice cakes: 50g
+- Vegan honey/agave syrup: 20g
+- Grape juice: 200ml
+- Handful of almonds: 25g
+
+**Macros:** Carbs 65g | Protein 6g | Fat 7g
+
+---
+
+## POST-MATCH RECOVERY (After match) | 520 kcal
+*(Within 30-60 minutes)*
+
+**Protein-Rich Recovery Smoothie**
+- Vegan protein powder (pea/hemp): 30g
+- Banana: 150g
+- Almond milk: 250ml
+- Vegan Greek yogurt (soy/coconut): 150g
+- Chia seeds: 15g
+- Berries (frozen): 80g
+
+**Macros:** Carbs 65g | Protein 32g | Fat 11g
+
+---
+
+## DINNER (7:00 PM) | 500 kcal
+
+**Lentil & Sweet Potato Stir-fry**
+- Red lentils (cooked): 150g
+- Sweet potato: 200g
+- Broccoli: 120g
+- Sesame oil: 8ml
+- Low-sodium soy sauce: 10ml
+- Ginger & garlic to taste
+
+**Macros:** Carbs 78g | Protein 16g | Fat 10g
+
+---
+
+## EVENING SNACK (9:00 PM) | 220 kcal
+*(Optional - if recovery needs)*
+
+**Wind-Down Option**
+- Hummus: 50g
+- Carrot & celery sticks: 150g
+- Pita bread (whole wheat): 50g
+
+**Macros:** Carbs 28g | Protein 7g | Fat 10g
+
+---
+
+## **DAILY TOTALS**
+- **Calories: 2,830 kcal**
+- **Carbohydrates: 417g**
+- **Protein: 107g**
+- **Fat: 78g**
+
+---
+
+## Hydration Recommendations
+- Water: 3.5-4 liters throughout the day
+- Electrolyte drink during match:</pre></td>
+                <td class="score-col"><span class="score score-high">8</span></td>
+                <td class="reasoning">The solution meets all mandatory requirements: it includes a complete 1-day meal plan with breakfast, lunch, and pre-match meal; all foods are vegan with plant-based proteins; the pre-match meal is appropriately timed with digestible carbs; and caloric/macronutrient targets support endurance performance. Daily caloric total (2,830 kcal), macronutrient breakdown, exact foods with portions, and meal timing are all clearly provided. Secondary criteria are substantially met, though the incomplete hydration recommendation and minor ambiguity about the optional evening snack are minor deficiencies. The plan is well-structured, practical, and appropriate for a 72kg endurance athlete.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "endurance - marathon preparation",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers exactly 1 day with all meals/snacks listed",
+      "Total daily carbohydrates are 450-550g (6.6-8.1g per kg body weight for endurance athletes)",
+      "Includes specific hydration timing recommendations throughout the day",
+      "All meals and snacks are practical, realistic, and support high carbohydrate intake"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a high-performance endurance athlete (marathon runner) requiring high carbohydrate intake and specific hydration timing throughout the day"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "82 kg",
+      "goal": "strength and muscle gain",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 4-5 meals distributed throughout the day with strategic timing around training",
+      "Total daily protein is at least 164g (2g per kg bodyweight) with each meal containing 30-40g protein",
+      "Includes a pre-training meal and post-training meal within appropriate windows",
+      "Meals are compact and practical (no more than 5-6 ingredients per meal, quick to prepare)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing elevated protein distribution and strategic meal timing around training sessions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "goal": "endurance and performance for afternoon match",
+      "restrictions": "vegan"
+    },
+    "solution_criteria": [
+      "Meal plan is exactly 1 day with breakfast, lunch, and pre-match meal",
+      "All meals are vegan with plant-based protein sources (legumes, tofu, nuts, seeds)",
+      "Pre-match meal is timed appropriately before afternoon soccer match with easily digestible carbohydrates",
+      "Plan supports endurance performance with adequate calories, carbohydrates, and protein distribution"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete.",
+    "scenario": "Testing with a sport-specific athlete with dietary restrictions (vegan soccer player) requiring alternative protein sources and nutrient timing for afternoon matches"
+  }
+]
