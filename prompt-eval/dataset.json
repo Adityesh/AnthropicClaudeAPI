@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name and region from an S3 URI (e.g., s3://my-bucket/path/to/file)",
+    "format": "regex"
+  },
+  {
+    "task": "Create a JSON IAM policy that allows read-only access to a specific S3 bucket",
+    "format": "json"
+  },
+  {
+    "task": "Write a Python function that converts an AWS CloudWatch log timestamp to ISO 8601 format",
+    "format": "python"
+  }
+]
